@@ -1,6 +1,8 @@
 class Quicksync < Formula
   desc "Lightweight iCloud-backed selective sync for macOS"
   homepage "https://github.com/SleeplessCatty/QuickSync"
+  url "https://github.com/SleeplessCatty/QuickSync/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "28db5d9e98ce5d3ae49bfef3a5f5599e99f6d167702ca8d662d0fd7767145014"
   head "https://github.com/SleeplessCatty/QuickSync.git", branch: "main"
   license "MIT"
 
